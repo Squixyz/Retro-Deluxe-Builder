@@ -137,3 +137,106 @@ Updates
 The program offers them when it opens. Close Azahar and accept:
 the courses are not rebuilt.
 
+# récapitulatif de mes propres idées ajouté dans ma build et mon builder
+
+## Récompenses
+- **24 personnages en métal**, avec des reflets, qui se débloquent console par console :
+  - **Bronze, argent et or** : avec 1 étoile ou plus dans les coupes 50cc, 100cc et 150cc, ou en battant les temps cibles
+  - **Rubis** : avec les pièces rouges
+- **36 véhicules en or**, à débloquer avec les coupes du mode miroir
+- **L / R** pour choisir entre les couleurs normales et le métal
+- Écran de félicitations à chaque déblocage, et page spéciale qui montre ta progression
+
+## Free Roam
+- **8 pièces rouges par circuit**, avec un compteur pendant la partie
+- Liste des pièces trouvées avec **Y** sur l'écran des licences
+- **Compteur `0/8`** à côté de chaque circuit
+
+## Licence
+- Vrais logos des coupes et nom de la console dans le tableau
+- **Note du Grand Prix** (étoiles et lettres)
+- **Fond d'écran au choix** derrière le Mii, avec tes propres images si tu veux
+- **Cadre doré et textes jaunes** à 100 %
+
+## Contre-la-montre
+- Page avec **tous tes meilleurs temps**
+- Temps **bronze, argent et or** à battre sur chaque circuit
+
+## Conduite
+- **Rail grind** sur les murets
+- **Deltaplane** et sons de remplacement créés pour la build
+
+## Menus et images
+- Vrais noms des circuits et des coupes
+- Logo différent pour chaque coupe
+- Écran titre plus doux
+- Images, textes et polices manquants ajoutés
+- Icône de la plume, avec ta propre image possible
+- Nom et icône du jeu dans Azahar et Discord
+
+## Corrections
+- Plantages connus corrigés
+- **Lakitu** ne te reprend plus en boucle
+- Les grands sauts ne comptent plus comme des chutes
+- Un petit saut ne te fait plus changer de route par erreur
+- Certains sols manquants sont redevenus solides
+- Un circuit en erreur ne bloque plus toute la construction
+
+## Le builder Windows
+- Construction du jeu en quelques clics, en **français et en anglais**
+- Arrêt et **reprise** possibles
+- Attend les pauses demandées par le site des circuits
+- **Mises à jour automatiques** depuis GitHub
+- Boutons pour réinstaller les corrections ou refaire les circuits en erreur
+
+# a summary of my own ideas, added to my build and my builder
+
+## Rewards
+- **24 metal characters** with a shiny effect, unlocked console by console:
+  - **Bronze, silver and gold**: get 1 star or more in the 50cc, 100cc and 150cc cups, or beat the target times
+  - **Ruby**: collect the red coins
+- **36 golden vehicles**, unlocked with the Mirror Mode cups
+- **L / R** to switch between normal colors and metal
+- Congratulations screen for each unlock, and a special page showing your progress
+
+## Free Roam
+- **8 red coins per course**, with a counter while you play
+- List of the coins you found: press **Y** on the license screen
+- **`0/8` counter** next to each course
+
+## License
+- Real cup logos and console name in the table
+- **Grand Prix rank** (stars and letters)
+- **Choice of background** behind your Mii, with your own images if you want
+- **Golden frame and yellow text** at 100%
+
+## Time Trials
+- Page with **all your best times**
+- **Bronze, silver and gold** times to beat on every course
+
+## Driving
+- **Rail grinding** on low walls
+- Replacement **glider** and sounds made for this build
+
+## Menus and images
+- Real course and cup names
+- A different logo for each cup
+- Softer title screen
+- Missing images, text and fonts added
+- Feather icon, with the option to use your own image
+- Game name and icon in Azahar and Discord
+
+## Fixes
+- Known crashes fixed
+- **Lakitu** no longer picks you up in an endless loop
+- Big jumps no longer count as falls
+- A small hop no longer switches you to another route by mistake
+- Some missing floors are solid again
+- One broken course no longer stops the whole build
+
+## The Windows builder
+- Builds the game in a few clicks, in **French and English**
+- Can be stopped and **resumed**
+- Waits when the course website asks for a pause
+- **Automatic updates** from GitHub
+- Buttons to reinstall the fixes or retry the failed courses
