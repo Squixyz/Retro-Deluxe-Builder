@@ -30,8 +30,6 @@ No Nintendo files are included: you need your own copy of the game. Unofficial f
 
 ⚠️ Only one file must not go on the console: dspfirm.cdc. It is next to rd-3ds, in the 3ds folder. The one from Azahar is a fake empty file. It would cut the sound on a real 3DS, and if it replaced yours, other homebrew apps would lose their sound too.
 
-3ds\ ~~dspfirm.cdc~~
-
 # Requis / required
 
 - [wiimms-szs-tools](https://github.com/Wiimm/wiimms-szs-tools/archive/refs/heads/master.zip) (do not unzip / ne pas dézipper)
