@@ -1,8 +1,10 @@
 # Retro-Deluxe-Builder
 
-<img width="531" height="88" alt="titre" src="https://github.com/user-attachments/assets/5a9d3df5-0042-4fcc-95d9-406ffcd861b6" />
+  <img width="531" height="88" alt="titre" src="https://github.com/user-attachments/assets/5a9d3df5-0042-4fcc-95d9-406ffcd861b6" />
 
 # Retro Deluxe Builder
+
+Français
 
 Retro Deluxe Builder est un programme Windows qui fabrique Mario Kart Retro Deluxe 3DS à partir de ton propre disque de Mario Kart Wii (USA).
 Il prépare les outils, convertit le disque, installe les circuits et copie le jeu dans Azahar, étape par étape.
@@ -10,14 +12,118 @@ Il ajoute aussi des corrections et des nouveautés : personnages en or, records 
 Les mises à jour se font en un clic depuis le programme.
 Aucun fichier de Nintendo n'est fourni : il faut ta propre copie du jeu. Projet de fan non officiel, basé sur Retro Deluxe d'Epic0522.
 
+English
+
 Retro Deluxe Builder is a Windows program that builds Mario Kart Retro Deluxe 3DS from your own Mario Kart Wii disc (USA).
 It sets up the tools, converts the disc, installs the courses and copies the game to Azahar, step by step.
 It also adds fixes and new features: golden characters, time trial records, license backgrounds, Grand Prix grades...
 Updates install in one click from the program.
 No Nintendo files are included: you need your own copy of the game. Unofficial fan project, based on Retro Deluxe by Epic0522.
 
-# Requis 
+# Requis / required
 
 - [wiimms-szs-tools](https://github.com/Wiimm/wiimms-szs-tools/archive/refs/heads/master.zip)
-- votre propre ROM Mario Kart Wii USA 
-- beaucoup de temps
+- votre propre ROM Mario Kart Wii USA / your own Mario Kart Wii USA ROM
+
+# Français
+
+COMMENT OBTENIR LE BUILDER ET FABRIQUER LE JEU
+
+Avant de commencer
+- Windows 10 ou 11 (64 bits) et une bonne connexion
+- 80 Go libres (estimation), sur un disque du PC, pas un disque réseau
+- Azahar, installé et ouvert au moins une fois : https://azahar-emu.org
+- L'image de ton propre disque Mario Kart Wii USA (RMCE01), en .iso ou .wbfs
+  Les versions Europe et Japon ne marchent pas
+
+1. Télécharger
+Va sur https://github.com/Squixyz/Retro-Deluxe-Builder/releases/latest
+et prends RetroDeluxeBuilder.zip (pas « Source code »).
+
+2. Extraire
+Clic droit sur le ZIP > « Extraire tout ».
+Ne lance rien depuis l'intérieur du ZIP et ne déplace pas le dossier « scripts ».
+
+3. Ouvrir
+Dans le dossier extrait, double-clique sur COMPILER.bat.
+Il fabrique RetroDeluxeBuilder.exe, puis l'ouvre.
+Windows peut afficher un avertissement, car le programme n'est pas signé.
+Le code complet est dans le dossier « source » si tu veux le vérifier.
+
+4. Installer Ubuntu (si le programme le propose)
+Accepte, puis choisis un nom et un mot de passe.
+Le mot de passe ne s'affiche pas quand tu l'écris, c'est normal.
+Redémarre le PC si Windows le demande, puis rouvre RetroDeluxeBuilder.exe.
+
+5. Construire
+Choisis ton disque, vérifie le dossier « sdmc » d'Azahar,
+ferme Azahar, puis clique sur « Construire / Reprendre ».
+
+6. Attendre
+Ça prend plusieurs heures : lance-le plutôt le soir.
+Désactive la mise en veille et laisse le PC branché.
+Tu peux arrêter : les étapes terminées sont gardées.
+
+7. Jouer
+Dans Azahar : Fichier > Charger un fichier > rd-3ds.3dsx
+
+En cas de problème
+- Clique de nouveau sur « Construire / Reprendre » : ça repart où ça s'est arrêté
+- Des circuits manquent : « Refaire les circuits en erreur »
+- Ça recommence : envoie le fichier %LocalAppData%\RetroDeluxeBuilder\journal.txt
+
+Mises à jour
+Le programme les propose à l'ouverture. Ferme Azahar et accepte :
+les circuits ne sont pas refaits.
+
+# English
+
+HOW TO GET THE BUILDER AND BUILD THE GAME
+
+Before you start
+- Windows 10 or 11 (64-bit) and a good internet connection
+- About 80 GB of free space (estimate), on a drive in your PC, not a network drive
+- Azahar, installed and opened at least once: https://azahar-emu.org
+- An image of your own US Mario Kart Wii disc (RMCE01), as .iso or .wbfs
+  The European and Japanese versions do not work
+
+1. Download
+Go to https://github.com/Squixyz/Retro-Deluxe-Builder/releases/latest
+and get RetroDeluxeBuilder.zip (not "Source code").
+
+2. Extract
+Right-click the ZIP > "Extract All".
+Don't run anything from inside the ZIP, and don't move the "scripts" folder.
+
+3. Open
+In the extracted folder, double-click COMPILER.bat.
+It creates RetroDeluxeBuilder.exe, then opens it.
+Windows may show a warning because the program is not signed.
+The full code is in the "source" folder if you want to check it.
+
+4. Install Ubuntu (if the program offers to)
+Accept, then choose a username and a password.
+The password stays invisible while you type it. This is normal.
+Restart your PC if Windows asks, then open RetroDeluxeBuilder.exe again.
+
+5. Build
+Choose your disc image, check the Azahar "sdmc" folder,
+close Azahar, then click "Build / Resume".
+
+6. Wait
+This takes several hours, so it's best to run it overnight.
+Turn off sleep mode and keep the PC plugged in.
+You can stop at any time: finished steps are kept.
+
+7. Play
+In Azahar: File > Load File > rd-3ds.3dsx
+
+If something goes wrong
+- Click "Build / Resume" again: it continues where it stopped
+- Some courses are missing: "Retry failed courses"
+- It keeps happening: send the file %LocalAppData%\RetroDeluxeBuilder\journal.txt
+
+Updates
+The program offers them when it opens. Close Azahar and accept:
+the courses are not rebuilt.
+
