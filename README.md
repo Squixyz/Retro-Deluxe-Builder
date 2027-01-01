@@ -22,6 +22,14 @@ It also adds fixes and new features: golden characters, time trial records, lice
 Updates install in one click from the program.
 No Nintendo files are included: you need your own copy of the game. Unofficial fan project, based on Retro Deluxe by Epic0522.
 
+# ⚠️ IMPORTANT ⚠️
+
+⚠️ Un seul fichier ne doit pas être copié sur la console : dspfirm.cdc. Il se trouve à côté de rd-3ds, dans le dossier « 3ds ». Celui fourni par Azahar est un faux fichier vide ; il couperait le son sur une véritable console 3DS et, s'il venait à remplacer le vôtre, d'autres applications « homebrew » perdraient également leur son.
+
+English
+
+⚠️ Only one file must not go on the console: dspfirm.cdc. It is next to rd-3ds, in the 3ds folder. The one from Azahar is a fake empty file. It would cut the sound on a real 3DS, and if it replaced yours, other homebrew apps would lose their sound too.
+
 # Requis / required
 
 - [wiimms-szs-tools](https://github.com/Wiimm/wiimms-szs-tools/archive/refs/heads/master.zip) (do not unzip / ne pas dézipper)
