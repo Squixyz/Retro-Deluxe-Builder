@@ -1,9 +1,7 @@
 <p align="center">
-  Retro-Deluxe-Builder
-  
   <img width="531" alt="Retro Deluxe Builder" src="https://github.com/user-attachments/assets/5a9d3df5-0042-4fcc-95d9-406ffcd861b6" />
 
-  Retro Demluxe Builder
+  Retro Deluxe Builder
 </p>
 
 Français
