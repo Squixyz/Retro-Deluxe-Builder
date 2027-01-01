@@ -10,6 +10,12 @@ Il ajoute aussi des corrections et des nouveautés : personnages en or, records 
 Les mises à jour se font en un clic depuis le programme.
 Aucun fichier de Nintendo n'est fourni : il faut ta propre copie du jeu. Projet de fan non officiel, basé sur Retro Deluxe d'Epic0522.
 
+Retro Deluxe Builder is a Windows program that builds Mario Kart Retro Deluxe 3DS from your own Mario Kart Wii disc (USA).
+It sets up the tools, converts the disc, installs the courses and copies the game to Azahar, step by step.
+It also adds fixes and new features: golden characters, time trial records, license backgrounds, Grand Prix grades...
+Updates install in one click from the program.
+No Nintendo files are included: you need your own copy of the game. Unofficial fan project, based on Retro Deluxe by Epic0522.
+
 # Requis 
 
 - [wiimms-szs-tools](https://github.com/Wiimm/wiimms-szs-tools/archive/refs/heads/master.zip)
