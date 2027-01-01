@@ -22,7 +22,7 @@ No Nintendo files are included: you need your own copy of the game. Unofficial f
 
 # Requis / required
 
-- [wiimms-szs-tools](https://github.com/Wiimm/wiimms-szs-tools/archive/refs/heads/master.zip)
+- [wiimms-szs-tools](https://github.com/Wiimm/wiimms-szs-tools/archive/refs/heads/master.zip) (do not unzip / ne pas dézippé)
 - votre propre ROM Mario Kart Wii USA / your own Mario Kart Wii USA ROM
 
 # Français
