@@ -26,7 +26,7 @@ No Nintendo files are included: you need your own copy of the game. Unofficial f
 
 ⚠️ Un seul fichier ne doit pas être copié sur la console : dspfirm.cdc. Il se trouve à côté de rd-3ds, dans le dossier « 3ds ». Celui fourni par Azahar est un faux fichier vide ; il couperait le son sur une véritable console 3DS et, s'il venait à remplacer le vôtre, d'autres applications « homebrew » perdraient également leur son.
 
-3ds\--dspfirm.cdc--
+3ds\~~dspfirm.cdc~~
 
 ⚠️ Only one file must not go on the console: dspfirm.cdc. It is next to rd-3ds, in the 3ds folder. The one from Azahar is a fake empty file. It would cut the sound on a real 3DS, and if it replaced yours, other homebrew apps would lose their sound too.
 
