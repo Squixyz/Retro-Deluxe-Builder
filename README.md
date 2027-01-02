@@ -32,7 +32,7 @@ N'utilise pas les deux builders en même temps.
 ## Requis
 
 - Windows 10 ou 11 (64 bits)
-- [Azahar](https://azahar-emu.org)
+- [Azahar](https://azahar-emu.org) (facultatif)
 - Ton propre disque Mario Kart Wii USA (RMCE01), en `.iso` ou `.wbfs`
 
 <details>
@@ -247,7 +247,7 @@ Don't use both builders at the same time.
 ## Required
 
 - Windows 10 or 11 (64-bit)
-- [Azahar](https://azahar-emu.org)
+- [Azahar](https://azahar-emu.org) (optional)
 - Your own Mario Kart Wii USA disc (RMCE01), as `.iso` or `.wbfs`
 
 <details>
